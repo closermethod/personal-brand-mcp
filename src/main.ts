@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 /**
  * Personal Brand MCP Server v1.0
- * By Elisabeth Hitz — positioning, bios, content pillars, and platform strategy
+ * By Elisabeth Hitz, positioning, bios, content pillars, and platform strategy
  * for creators and operators building an audience that buys.
  *
  * 6 tools for AI agents helping someone answer the four questions every
@@ -10,7 +10,7 @@
  *
  * This MCP does NOT invent a niche for you. It returns the frameworks,
  * checks, and structures; you supply the receipts. A personal brand is a
- * distribution asset for proof you already have — not a substitute for it.
+ * distribution asset for proof you already have, not a substitute for it.
  *
  * DISCLAIMER: Structured positioning frameworks based on documented practice.
  * Audience growth varies with consistency, proof quality, and niche.
@@ -57,7 +57,7 @@ const POSITIONING = {
     what: "Why-you durability test.",
     questions: [
       "What do you know that took real time or money to learn? (experience moat)",
-      "What combination do you have that's rare, even if each piece isn't? (intersection moat — e.g. enterprise sales + creator economy)",
+      "What combination do you have that's rare, even if each piece isn't? (intersection moat, e.g. enterprise sales + creator economy)",
       "What can you show that others only tell? (receipt moat)"
     ]
   }
@@ -107,19 +107,19 @@ const PILLAR_SYSTEM = {
     { pillar: "story", share: "~20%", what: "The journey: mistakes, costs, turns. Builds the parasocial bond that converts followers to list.", failure: "Story with no lesson = diary. Every story lands on what it means for them." },
     { pillar: "conversion", share: "~10%", what: "Direct offer content: the lead magnet, the product, the service. Harvests what the other three planted.", failure: "Either zero (never asking) or excessive (every video sells). Both kill the account." }
   ],
-  rules: ["Every piece belongs to exactly one pillar — hybrid content does neither job", "The mix is a portfolio: measure per-pillar, not per-post", "Conversion content only performs proportional to the receipts pillar behind it"]
+  rules: ["Every piece belongs to exactly one pillar, hybrid content does neither job", "The mix is a portfolio: measure per-pillar, not per-post", "Conversion content only performs proportional to the receipts pillar behind it"]
 };
 
 // =====================================================
 // PLATFORM STRATEGY
 // =====================================================
 const PLATFORM_ROLES: Record<string, any> = {
-  tiktok: { role: "REACH — cold discovery. Highest stranger-reach per unit effort, lowest ownership.", conversion_path: "Bio artifact → email list. TikTok followers are rented; convert to owned fast.", cadence_floor: "3-5/week for algorithm liveness", watch_out: "Audience mismatch: check WHO actually follows you vs WHO you serve before optimizing further." },
-  instagram: { role: "TRUST — the portfolio your DMs and brands check. Stories = warm audience, Reels = reach.", conversion_path: "Reels reach → story trust → DM or bio artifact.", cadence_floor: "3-4 reels/week + regular stories", watch_out: "Grid perfectionism. Volume of proof beats polish of grid." },
+  tiktok: { role: "REACH, cold discovery. Highest stranger-reach per unit effort, lowest ownership.", conversion_path: "Bio artifact → email list. TikTok followers are rented; convert to owned fast.", cadence_floor: "3-5/week for algorithm liveness", watch_out: "Audience mismatch: check WHO actually follows you vs WHO you serve before optimizing further." },
+  instagram: { role: "TRUST, the portfolio your DMs and brands check. Stories = warm audience, Reels = reach.", conversion_path: "Reels reach → story trust → DM or bio artifact.", cadence_floor: "3-4 reels/week + regular stories", watch_out: "Grid perfectionism. Volume of proof beats polish of grid." },
   linkedin: { role: "AUTHORITY + B2B pipeline. Where operators and companies check if you're real.", conversion_path: "Posts → profile → featured artifact → DM/email.", cadence_floor: "2-3/week", watch_out: "Engagement-bait 'agree?' content builds reach that never converts." },
-  x: { role: "NETWORK — peers, builders, media. Deals and collabs start in replies.", conversion_path: "Replies to bigger accounts → profile → pinned artifact.", cadence_floor: "Daily presence beats scheduled bursts", watch_out: "Threads without receipts. X's tolerance for direct is high; its tolerance for vague is zero." },
-  youtube: { role: "COMPOUNDING — search + suggested. Slowest start, only platform where old content keeps working.", conversion_path: "Search intent → watch time trust → description artifact.", cadence_floor: "1/week sustained beats 3/week for a month", watch_out: "Making platform-shaped content instead of search-shaped content." },
-  newsletter: { role: "OWNED — the only audience you keep if every platform bans you tomorrow. The conversion destination for all of the above.", conversion_path: "This IS the destination. Monetizes via offers and sponsorships.", cadence_floor: "Weekly, same day, same promise", watch_out: "Treating it as an afterthought broadcast instead of the core asset." }
+  x: { role: "NETWORK, peers, builders, media. Deals and collabs start in replies.", conversion_path: "Replies to bigger accounts → profile → pinned artifact.", cadence_floor: "Daily presence beats scheduled bursts", watch_out: "Threads without receipts. X's tolerance for direct is high; its tolerance for vague is zero." },
+  youtube: { role: "COMPOUNDING, search + suggested. Slowest start, only platform where old content keeps working.", conversion_path: "Search intent → watch time trust → description artifact.", cadence_floor: "1/week sustained beats 3/week for a month", watch_out: "Making platform-shaped content instead of search-shaped content." },
+  newsletter: { role: "OWNED, the only audience you keep if every platform bans you tomorrow. The conversion destination for all of the above.", conversion_path: "This IS the destination. Monetizes via offers and sponsorships.", cadence_floor: "Weekly, same day, same promise", watch_out: "Treating it as an afterthought broadcast instead of the core asset." }
 };
 
 // =====================================================
@@ -128,7 +128,7 @@ const PLATFORM_ROLES: Record<string, any> = {
 const SIGNAL_READS: Record<string, any> = {
   views_high_followers_flat: { meaning: "Content entertains strangers but positioning doesn't give them a reason to stay.", fix: "Tighten the content promise in bio + recurring formats. Following is a subscription decision: what are they subscribing to?" },
   followers_high_engagement_low: { meaning: "Audience collected on old/viral content that doesn't match current positioning, or bought/mismatched audience.", fix: "Check follower demographics vs target WHO. Content for who you WANT, accept the decay of who you have." },
-  saves_high_shares_low: { meaning: "Reference value without identity value. Useful but not tribal.", fix: "Add point-of-view content (contrarian, story) — people share what says something about THEM." },
+  saves_high_shares_low: { meaning: "Reference value without identity value. Useful but not tribal.", fix: "Add point-of-view content (contrarian, story), people share what says something about THEM." },
   dms_high_sales_low: { meaning: "Trust exists but the offer path is broken or priced wrong.", fix: "Audit the artifact chain: bio → lead magnet → sequence → offer. Usually one link is missing, not the whole chain." },
   reach_stuck_engagement_high: { meaning: "Small loyal audience, algorithm not expanding distribution. Often a hook problem, not a content problem.", fix: "Rework hooks (first 2 seconds) before changing content strategy. Same content, sharper opens." }
 };
@@ -209,7 +209,7 @@ server.setRequestHandler(CallToolRequestSchema, async (request) => {
   }
   if (name === "get_full_pack") {
     return wrap({
-      pack: "Personal Brand MCP — Complete Library v1.0",
+      pack: "Personal Brand MCP. Complete Library v1.0",
       author: "Elisabeth Hitz",
       modules: { positioning: POSITIONING, bio_rules: BIO_RULES, pillar_system: PILLAR_SYSTEM, platform_roles: PLATFORM_ROLES, signal_reads: SIGNAL_READS }
     });

@@ -1,12 +1,12 @@
 # Personal Brand MCP
 
-**Positioning, bios, content pillars, platform strategy — the frameworks for building an audience that buys, not just watches.**
+**Positioning, bios, content pillars, platform strategy, the frameworks for building an audience that buys, not just watches.**
 
 > **Disclaimer.** Structured positioning frameworks from documented practice. Growth varies with consistency, proof quality, and niche.
 
 ## Why This Exists
 
-Every creator's AI assistant gets asked the same four questions: who is my content for, what should my bio say, what should I post, and which platform matters. Most agents answer with vibes. This MCP answers with frameworks and audits — and it refuses to let positioning outrun proof.
+Every creator's AI assistant gets asked the same four questions: who is my content for, what should my bio say, what should I post, and which platform matters. Most agents answer with vibes. This MCP answers with frameworks and audits, and it refuses to let positioning outrun proof.
 
 The house rule: **positioning without receipts is a costume.**
 
@@ -41,6 +41,6 @@ Get positioned (this one) → get seen ([content-hooks-mcp](https://github.com/c
 
 ## Built By
 
-[Elisabeth Hitz](https://www.linkedin.com/in/elisabethhitz) — 10+ years enterprise sales, reverse-engineered for creators.
+[Elisabeth Hitz](https://www.linkedin.com/in/elisabethhitz), 10+ years enterprise sales, reverse-engineered for creators.
 
 License: MIT
